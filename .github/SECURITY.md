@@ -1,5 +1,7 @@
 # Security Policy
 
+Please do not report any security vulnerabilities for this repository because it will be archived once recipya-rs is reaches v1.0.0. Instead, please report vulnerabilities for [recipya-rs](https://gitHub.com/reaper47/recipya-rs).
+
 ## Supported Versions
 
 The following versions of the project are currently being supported with security updates.
