@@ -10,6 +10,11 @@
 [Explore the docs](https://recipya.musicavis.ca/docs/) · 
 [Demo](https://recipya-app.musicavis.ca)
 
+> [!IMPORTANT]
+> **New here? Try Recipya Rust:** [Live demo](https://recipya.ca) · [Migration guide](https://github.com/reaper47/recipya-rs/blob/main/docs/migration-from-recipya-go-version.md)
+>
+> This Go version will be archived in 2027; Recipya Rust is the future of Recipya.
+
 ## Introduction
 
 A clean, simple and powerful recipe manager web application for unforgettable family recipes, empowering you to curate and share your favorite recipes.
